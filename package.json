@@ -15,11 +15,11 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@astrojs/mdx": "^7.0.7",
-    "@astrojs/starlight": "^0.41.7",
-    "astro": "^7.2.4",
-    "sharp": "^0.35.3"
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/mdx": "^7.0.8",
+    "@astrojs/starlight": "^0.41.11",
+    "astro": "^7.5.5",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "remark-code-import": "^1.2.0",
